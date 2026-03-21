@@ -4,6 +4,8 @@ A powerful prompt management system for ComfyUI. Store, categorize, search, and 
 
 ![Main Pipeline](Main%20Pipeline.png)
 
+![Prompt Database Manager](Prompt%20DB.png)
+
 ---
 
 ## ✨ Features
