@@ -47,7 +47,7 @@ Search for **"Prompt Database"** in the ComfyUI Manager and install.
 ### Manual
 ```bash
 cd ComfyUI/custom_nodes/
-git clone https://github.com/your-username/comfyui-prompt-db.git
+git clone https://github.com/HalfikCode/ComfyUI-Prompt-DB.git
 ```
 
 Restart ComfyUI. No additional dependencies required.
